@@ -1,0 +1,240 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+  font-size: 1rem;
+  z-index: 5;
+  font-family: system-ui;
+  position:relative;
+  color:#000;
+}
+
+body{
+  overflow-x: hidden;
+}
+
+a{
+  text-decoration: none;
+}
+
+input{
+  width:100%;
+  height: 40px;
+  border-radius:6px;
+  padding-left:10px;
+  border:none;
+}
+
+input:focus{
+  outline:none;
+}
+
+/* login */
+.auth{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-form{
+  width: 500px;
+  background-color: #eee;
+  padding:25px;
+  border-radius:10px;
+  box-shadow: 0px 0px 30px 0px #0000004e;
+}
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+.form_item{
+  margin-bottom:20px;
+}
+.form_item label{
+  margin-bottom: 3px;
+}
+.form_item:last-child {
+  text-align: center;
+  margin-top:30px;
+}
+.form_item:last-child button{
+  padding:12px;
+  background-color: blue;
+  color:#fff;
+  border:transparent;
+  border-radius:6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.form_item:last-child button:hover{
+  background-color: rgba(16, 16, 150, 0.861);
+}
+
+/* dashboard */ 
+.dashboard{
+  
+}
+.aside{
+  width: 250px;
+  position: fixed;
+  top:0;
+  left:0;
+  height: 100vh;
+  background-color: blue;
+}
+.aside_logo{
+  height: 79px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.aside_logo span{
+  font-size: 2rem;
+  font-weight: 900;
+  color:#fff
+}
+.aside_list{
+  margin-top:25px;
+  padding:10px;
+}
+.aside_item a{
+  display: block;
+  border:1px solid #fff;
+  padding:10px 10px 10px 25px;
+  border-radius: 35px;
+  color:#fff;
+  margin-bottom: 10px;
+  transition: .3s;
+}
+.aside_item a:hover, .aside_item a.active{
+  background-color:#fff;
+  color: blue;
+}
+.dashboard_right{
+  width: calc(100% - 250px);
+  left:250px
+}
+.dashboard_nav{
+  background-color: #fff;
+  padding:20px 10px;
+  text-align: right;
+  box-shadow: 0px 0px 30px 0px #0000004e;
+}
+.logout-btn{
+  padding:10px;
+  border-radius: 6px;
+  border:none;
+  background-color: red;
+  color:#fff;
+  cursor: pointer;
+}
+
+.dashboard_main{
+  padding:15px;
+}
+
+.add_product{
+  margin-bottom: 40px;
+}
+
+.add_product a {
+  padding: 15px;
+  background-color: green;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+}
+.page-title{
+  font-size: 1.6rem;
+  margin-bottom:25px;
+}
+
+.box{
+  min-height: calc(100vh - (79px + 46px));
+  box-shadow: 0px 0px 10px 0px #0000005d;
+  padding:15px;
+  border-radius:10px;
+}
+.box.box_text{
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box.box_text h1{
+  font-size: 3rem;
+  line-height: 3.2rem;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+thead{
+  background-color: silver;
+}
+thead tr th{
+  text-align: left;
+  padding:15px;
+}
+tbody tr:nth-child(even){
+  background-color:#eee
+}
+tbody tr td{
+  text-align: left;
+  padding:15px;
+}
+
+
+/*add_product*/
+
+.form_add_product{
+  width: 500px;
+  margin-top: 100px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #eee;
+  box-shadow: 0px 0px 30px 0px #0000004e;
+  padding: 30px 15px;
+}
+
+.form_add_product button{
+  padding: 15px;
+  border-radius: 6px;
+  background-color: blue;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.form_add_product input{
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.add_product_btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+tbody td .action a{
+  display: inline-block;
+  background-color: silver;
+  padding: 5px;
+  border-radius:3px;
+  color:#fff
+}
+tbody td .action a:first-child{
+  background-color: blue;
+}
+tbody td .action a:last-child{
+  background-color: red;
+}
+tbody td .emptydata{
+  padding:15px;
+  text-align: center;
+  background-color: #0000ff1f;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produits</title>
+    <link rel="stylesheet" href="style/style.css">
+  </head>
+  <body>
+    <section class="dashboard">
+      <aside class="dashboard_ left aside">
+        <a class="aside_logo">
+          <span href="/dashboard.html">GESTION</span>
+        </a>
+        <ul class="aside_list">
+          <li class="aside_item"><a href="/dashboard.html">Accueil</a></li>
+          <li class="aside_item"><a href="/product.html" class="active">Produits</a></li>
+        </ul>
+      </aside>
+      <div class="dashboard_right">
+        <nav class="dashboard_nav">
+          <button class="logout-btn">Se déconnecter</button>
+        </nav>
+        <main class="dashboard_main">
+          <h2 class="page-title">Modifier le produit: <span></span></h2>
+          <div class="box">
+            <form class="form_add_product" id="editProduct">
+                <label for="name">Nom</label>
+                <input type="text" name="name">
+                <label for="price">Prix U.</label>
+                <input type="number" name="price">
+                <label for="qte">Qte</label>
+                <input type="number" name="qte">
+                <div class="add_product_btn">
+                    <button type="submit">Soumettre</button>
+                </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </section>
+  <script src="js/script.js"></script>
+  <script src="js/product.js"></script>
+  </body>
+</html>

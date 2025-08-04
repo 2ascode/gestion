@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produits</title>
+    <link rel="stylesheet" href="style/style.css">
+  </head>
+  <body>
+    <section class="dashboard">
+      <aside class="dashboard_ left aside">
+        <a class="aside_logo">
+          <span href="/dashboard.html">GESTION</span>
+        </a>
+        <ul class="aside_list">
+          <li class="aside_item"><a href="/dashboard.html">Accueil</a></li>
+          <li class="aside_item"><a href="/product.html" class="active">Produits</a></li>
+        </ul>
+      </aside>
+      <div class="dashboard_right">
+        <nav class="dashboard_nav">
+          <button class="logout-btn">Se déconnecter</button>
+        </nav>
+        <main class="dashboard_main">
+          <h2 class="page-title">Produits</h2>
+          <div class="add_product">
+            <a href="add_product.html">Ajouter produit</a>
+          </div>
+          <div class="box">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nom</th>
+                  <th>Prix U.</th>
+                  <th>Qte</th>
+                  <th>Prix Total</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="productsList">
+              </tbody>
+            </table>
+          </div>
+        </main>
+      </div>
+    </section>
+  <script src="js/script.js"></script>
+  <script src="js/product.js"></script>
+  </body>
+</html>
